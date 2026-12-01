@@ -44,6 +44,9 @@ h2.ch span{background:var(--blue);color:#fff;border:3px solid var(--edge);border
 .meta .facts{margin:0;font-size:13px;color:var(--muted);white-space:nowrap}
 .dl{margin-top:auto;min-height:44px;display:grid;place-items:center;text-decoration:none;border:3px solid var(--edge);border-radius:14px;background:var(--green);color:#fff;
   font:700 16px "Noto Sans TC",sans-serif;box-shadow:0 4px 0 var(--edge)}
+.alt{display:flex;gap:6px;justify-content:space-between;font-size:13px;margin-top:8px}
+.alt a{color:var(--blue);font-weight:700;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
+.poster iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .dl:hover{filter:brightness(1.06)}.dl:active{translate:0 3px;box-shadow:0 1px 0 var(--edge)}
 .dl:focus-visible,.poster:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
 .note{background:var(--card);border:4px solid var(--edge);border-radius:20px;padding:18px 22px;box-shadow:0 6px 0 var(--edge);max-width:760px}
@@ -64,13 +67,13 @@ h2.ch span{background:var(--blue);color:#fff;border:3px solid var(--edge);border
 <section class="band">
   <div class="note">
     <h3>點樣用</h3>
-    <p>網站版係 720×1280 壓縮版，方便手機睇同下載。內容跟現行《物理課程及評估指引（中四至中六）》。</p>
+    <p>撳封面用 YouTube 播放；學校網絡封咗 YouTube 就撳「直接播放」。「下載影片」係 720×1280 壓縮版。內容跟現行《物理課程及評估指引（中四至中六）》。</p>
     <p>出片次序：力和運動 → 熱和氣體 → 波動 → 電和磁 → 放射現象和核能 → 四個選修。</p>
   </div>
 </section>
 <script>
 {
-const VIDS=[{"n": 1, "file": "01_f01_scalar_vector", "title": "標量與向量", "code": "F1", "fmt": "比較對決", "ch": "力和運動", "dur": 90, "mb": 3.1}, {"n": 2, "file": "02_f02_st_graph", "title": "s-t 圖", "code": "F2", "fmt": "圖像判讀", "ch": "力和運動", "dur": 88, "mb": 3.2}, {"n": 3, "file": "03_vt_graph", "title": "v-t 圖", "code": "F3", "fmt": "圖像判讀", "ch": "力和運動", "dur": 101, "mb": 3.5}, {"n": 4, "file": "04_f04_suvat", "title": "勻加速運動方程", "code": "F4", "fmt": "公式拆解", "ch": "力和運動", "dur": 94, "mb": 3.1}, {"n": 5, "file": "05_f05_vertical_throw", "title": "自由落體與豎直拋射", "code": "F5", "fmt": "60 秒例題", "ch": "力和運動", "dur": 88, "mb": 2.7}, {"n": 6, "file": "06_f06_inertia", "title": "牛頓第一定律與慣性", "code": "F6", "fmt": "生活解謎", "ch": "力和運動", "dur": 91, "mb": 3.2}, {"n": 7, "file": "07_f07_newton2", "title": "牛頓第二定律", "code": "F7", "fmt": "公式拆解", "ch": "力和運動", "dur": 81, "mb": 2.5}, {"n": 8, "file": "08_f08_newton3", "title": "牛頓第三定律", "code": "F8", "fmt": "常見錯誤", "ch": "力和運動", "dur": 80, "mb": 2.7}, {"n": 9, "file": "09_f09_incline", "title": "力的分解與斜面", "code": "F9", "fmt": "60 秒例題", "ch": "力和運動", "dur": 87, "mb": 2.7}, {"n": 10, "file": "10_f10_friction_fbd", "title": "摩擦力與自由體圖", "code": "F10", "fmt": "概念三幕", "ch": "力和運動", "dur": 84, "mb": 2.9}];
+const VIDS=[{"n": 1, "file": "01_f01_scalar_vector", "title": "標量與向量", "code": "F1", "fmt": "比較對決", "ch": "力和運動", "yt": "KD1KOVQt0hg", "dur": 90, "mb": 3.1}, {"n": 2, "file": "02_f02_st_graph", "title": "s-t 圖", "code": "F2", "fmt": "圖像判讀", "ch": "力和運動", "yt": "b3SLcS_mKQs", "dur": 88, "mb": 3.2}, {"n": 3, "file": "03_vt_graph", "title": "v-t 圖", "code": "F3", "fmt": "圖像判讀", "ch": "力和運動", "yt": "93sDEhH-6PU", "dur": 101, "mb": 3.5}, {"n": 4, "file": "04_f04_suvat", "title": "勻加速運動方程", "code": "F4", "fmt": "公式拆解", "ch": "力和運動", "yt": "EW4G1555nyU", "dur": 94, "mb": 3.1}, {"n": 5, "file": "05_f05_vertical_throw", "title": "自由落體與豎直拋射", "code": "F5", "fmt": "60 秒例題", "ch": "力和運動", "yt": "iTR1TFXR2zU", "dur": 88, "mb": 2.7}, {"n": 6, "file": "06_f06_inertia", "title": "牛頓第一定律與慣性", "code": "F6", "fmt": "生活解謎", "ch": "力和運動", "yt": "6A2z9LBsebE", "dur": 91, "mb": 3.2}, {"n": 7, "file": "07_f07_newton2", "title": "牛頓第二定律", "code": "F7", "fmt": "公式拆解", "ch": "力和運動", "yt": "kMvPv37Bh3Q", "dur": 81, "mb": 2.5}, {"n": 8, "file": "08_f08_newton3", "title": "牛頓第三定律", "code": "F8", "fmt": "常見錯誤", "ch": "力和運動", "yt": "aAPNNBtGH2o", "dur": 80, "mb": 2.7}, {"n": 9, "file": "09_f09_incline", "title": "力的分解與斜面", "code": "F9", "fmt": "60 秒例題", "ch": "力和運動", "yt": "rcWvDs3tKFg", "dur": 87, "mb": 2.7}, {"n": 10, "file": "10_f10_friction_fbd", "title": "摩擦力與自由體圖", "code": "F10", "fmt": "概念三幕", "ch": "力和運動", "yt": "cUB8VFeUWtg", "dur": 84, "mb": 2.9}];
 const mmss=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
 const main=document.getElementById("main");
 const chs=[...new Set(VIDS.map(v=>v.ch))];
@@ -79,16 +82,25 @@ main.innerHTML=chs.map(ch=>{const vs=VIDS.filter(v=>v.ch===ch);return `<h2 class
   <button class="poster" data-n="${v.n}" aria-label="播放《${v.title}》">
     <img src="v/${v.file}.jpg" alt="《${v.title}》封面" loading="lazy"><span class="no">${v.code}</span><span class="play"></span></button>
   <div class="meta"><h3>${v.title}</h3><p class="by">${v.fmt}</p><p class="facts">${mmss(v.dur)}　·　${v.mb} MB</p>
-  <a class="dl" href="v/${v.file}.mp4" download="${v.title}.mp4">下載影片</a></div></li>`).join("")}</ul>`}).join("");
-main.addEventListener("click",e=>{
-  const p=e.target.closest(".poster");
-  if(p&&!p.querySelector("video")){
-    const v=VIDS.find(x=>x.n==p.dataset.n);
-    main.querySelectorAll(".poster video").forEach(x=>x.pause());
+  <a class="dl" href="v/${v.file}.mp4" download="${v.title}.mp4">下載影片</a>
+  <div class="alt">${v.yt?`<a href="https://youtube.com/shorts/${v.yt}" target="_blank" rel="noopener">YouTube ↗</a>`:""}<a href="#" data-local="${v.n}">直接播放</a></div></div></li>`).join("")}</ul>`}).join("");
+const stopAll=()=>main.querySelectorAll(".poster").forEach(p=>{if(p.dataset.on){p.innerHTML=p.dataset.orig;delete p.dataset.on}});
+const play=(n,local)=>{
+  const v=VIDS.find(x=>x.n==n), p=main.querySelector(`.poster[data-n="${n}"]`);
+  stopAll(); p.dataset.orig=p.innerHTML; p.dataset.on=1;
+  if(v.yt&&!local){
+    p.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.yt}?autoplay=1&playsinline=1&rel=0" title="《${v.title}》" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  }else{
     const vid=document.createElement("video");
     vid.src=`v/${v.file}.mp4`;vid.controls=true;vid.playsInline=true;vid.poster=`v/${v.file}.jpg`;
     p.replaceChildren(vid);vid.play().catch(()=>{});
   }
+};
+main.addEventListener("click",e=>{
+  const l=e.target.closest("[data-local]");
+  if(l){e.preventDefault();play(l.dataset.local,true);return}
+  const p=e.target.closest(".poster");
+  if(p&&!p.dataset.on)play(p.dataset.n,false);
 });
 }
 </script>
